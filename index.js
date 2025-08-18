@@ -1,6 +1,8 @@
 // problem 1
 function reverseString(word) {
-  return word.split("").reverse().join("");
+  const letters = word.split("");
+  const reversedLetters = letters.reverse();
+  return reversedLetters.join("");
 }
 
 // problem 2
